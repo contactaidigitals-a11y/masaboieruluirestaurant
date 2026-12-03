@@ -146,9 +146,11 @@ let unavailableMenuKeys = new Set();
 let pendingWhatsAppUrl = "";
 
 const DAILY_MENU_BY_DAY = {
-  1: { day: "Luni", src: "assets/meniu-zilei-luni.jpg" },
-  2: { day: "Marți", src: "assets/meniu-zilei-marti.jpg" },
-  4: { day: "Joi", src: "assets/meniu-zilei-joi.jpg" },
+  1: { day: "Luni", src: "assets/meniu-zilei-luni.jpg?v=20261203" },
+  2: { day: "Marți", src: "assets/meniu-zilei-marti.jpg?v=20261203" },
+  3: { day: "Miercuri", src: "assets/meniu-zilei-miercuri.jpg?v=20261203" },
+  4: { day: "Joi", src: "assets/meniu-zilei-joi.jpg?v=20261203" },
+  5: { day: "Vineri", src: "assets/meniu-zilei-vineri.jpg?v=20261203" },
 };
 const DAILY_MENU_GALLERY = Object.values(DAILY_MENU_BY_DAY);
 
